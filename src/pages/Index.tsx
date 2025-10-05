@@ -28,7 +28,7 @@ const Index = () => {
           <div className="flex items-center gap-2">
             <Shield className="w-8 h-8 text-primary" />
             <span className="text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-              SecureAI
+              CodeSecure
             </span>
           </div>
           <Button variant="outline" className="border-primary/50 hover:bg-primary/10 hover:border-primary">
@@ -120,7 +120,7 @@ const Index = () => {
 
         {/* Footer */}
         <footer className="container mx-auto px-4 py-8 text-center text-muted-foreground text-sm">
-          <p>© 2025 SecureAI. Building the future of code security.</p>
+          <p>© 2025 CodeSecure. Building the future of code security.</p>
         </footer>
       </div>
     </div>
