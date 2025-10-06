@@ -49,7 +49,7 @@ const Index = () => {
               <div className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-primary/10 to-secondary/10 border border-primary/30 backdrop-blur-sm shadow-lg">
                 <Sparkles className="w-4 h-4 text-primary animate-pulse" />
                 <span className="text-sm font-semibold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-                  Coming Soon • Early Access Available
+                  Coming Soon
                 </span>
               </div>
             </div>
