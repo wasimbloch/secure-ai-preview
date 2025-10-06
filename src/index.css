@@ -48,9 +48,12 @@ All colors MUST be HSL.
     --shadow-glow: 0 0 40px hsl(189 94% 55% / 0.3);
     --shadow-glow-lg: 0 0 80px hsl(189 94% 55% / 0.4);
     --shadow-card: 0 8px 32px hsl(220 26% 4% / 0.5);
+    --shadow-elegant: 0 10px 40px -10px hsl(189 94% 55% / 0.25);
+    --shadow-xl: 0 20px 50px -12px hsl(220 26% 4% / 0.7);
 
     /* Animation */
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
   }
 }
 
